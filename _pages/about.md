@@ -63,7 +63,7 @@ The platform can be accessed [here](https://zjughls.jinriyuefa.com/login).
 
 ## Publications
 
-\* Corresponding author. Papers are grouped by year; journal papers are listed by their first online publication year.
+\* Corresponding author.
 
 ### 2027
 
