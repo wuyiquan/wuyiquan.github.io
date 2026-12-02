@@ -63,8 +63,6 @@ The platform can be accessed [here](https://zjughls.jinriyuefa.com/login).
 
 ## Publications
 
-\* Corresponding author.
-
 ### 2027
 
 - **LKMBench: A Comprehensive Unit-Level Analysis of Legal Knowledge Mastery in Large Language Models**  
