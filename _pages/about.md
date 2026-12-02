@@ -27,16 +27,18 @@ I am the lead contributor to the open-source legal LLM project [wisdomInterrogat
 ❗️I am currently recruiting graduate students. If you are interested in applying to join my group or collaborating with me, please feel free to [contact me](mailto:wuyiquan@zju.edu.cn).
 
 # 🔥 News
-- *2026.08*: &nbsp;🎉🎉 **Two** papers are accepted by EMNLP'26!
-- *2026.05*: &nbsp;🎉🎉 **One** paper is accepted by KDD'26!
-- *2026.04*: &nbsp;🎉🎉 **Three** papers are accepted by ACL'26!
-- *2026.04*: &nbsp;🎉🎉 **One** paper is accepted by ICAIL'26! 
-- *2026.01*: &nbsp;🎉🎉 **One** paper is accepted by AI Review (IF=13.9)! 
+- *2026.12*: &nbsp;🎉🎉 **Two** papers have been accepted to AAAI 2027: LKMBench (Main Track) and CourtSim (Demo Track)!
+- *2026.08*: &nbsp;🎉🎉 **Two** papers have been accepted to EMNLP 2026!
+- *2026.05*: &nbsp;🎉🎉 **One** paper has been accepted by KDD'26!
+- *2026.04*: &nbsp;🎉🎉 **Three** papers have been accepted to ACL'26!
+- *2026.04*: &nbsp;🎉🎉 **One** paper has been accepted by ICAIL'26! 
+- *2026.01*: &nbsp;🎉🎉 **One** paper has been accepted by AI Review (IF=13.9)! 
 - *2026.01*: &nbsp;🎉🎉 We successfully organized the AILaw Bridge (Bridge between Artificial Intelligence and Law) at AAAI 2026!  
-- *2025.11*: &nbsp;🎉🎉 **Two** papers are accepted by AAAI'26! 
-- *2025.09*: &nbsp;🎉🎉 Honored to deliver a talk at the Faculty of Law, HKU!
+- *2025.11*: &nbsp;🎉🎉 **Two** papers have been accepted to AAAI'26! 
 
 # 📝 Projects and Publications
+
+## Projects
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='../images/luwen.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -59,90 +61,191 @@ The platform can be accessed [here](https://zjughls.jinriyuefa.com/login).
 </div>
 </div>
 
-- ``KDD'26`` ["GraTAG: Production AI Search via Graph-Based Query Decomposition and Triplet Aligned Generation with Rich Multimodal Representations"](), Bo Tang, Junyi Zhu, Ang Li, **Yiquan Wu**, Kun Kuang, Beihong Jin, Jiahao Wu, Hao Wang, Chenyang Xi, Yuchen Feng, Wenqiang Wei, Chunyu Li, Zehao Lin, Zhiyu Li, Feiyu Xiong, Beibei Li, Kaiwen Wei, Jingrun Chen
-  
-- ``ACL'26-Findings`` ["‘I Don't Know What to Say’: A Fact-Filling Questionnaire Method to Help Non-Experts Talk to LegalAI Assistant"](https://aclanthology.org/2026.findings-acl.592/), Yuting Huang, **Yiquan Wu**\*, Meitong Guo, Ang Li, Xiaozhong Liu, Keting Yin, Fei Wu, Kun Kuang
+## Publications
 
-- ``ACL'26-Findings`` __["SplitThenMerge: Token-Level Skill-Compositional Sparse Mixture-of-Experts for Complex Domain-Specific Tasks"](https://aclanthology.org/2026.findings-acl.606/), Yuting Huang, Jiawen Zhang, **Yiquan Wu**\*, Yinghao Hu, Fei Wu, Kun Kuang
-  
-- ``ACL'26`` ["SAFO: Stable Adaptive Fairness Optimization for LLM-Based Social Survey Simulation"](https://aclanthology.org/2026.acl-long.1458/), Chenxi Lin, Zhuoren Jiang, Kaisong Song, **Yiquan Wu**
-  
-- ``ICAIL'26`` ["Retrieval, Discrimination, and Execution: A Synergistic LLM Framework for Legal Mathematical Reasoning Task"](), Jiawen Zhang, Bowen Tan, Yuting Huang, Xiao Chi, Bin Wei, Minghui Xiong, **Yiquan Wu**\*
-  
-- ``Artificial Intelligence Review`` ["LegalAI Research in LLM Era: Data, Modeling and Evaluation"](https://link.springer.com/article/10.1007/s10462-026-11514-9), Xiao Chi, Wei Wang, Ziyao Zhang, Ang Li, Yuting Huang, **Yiquan Wu**\*, Kun Kuang, Changlong Sun, Xiaozhong Liu, Fei Wu, Minghui Xiong
+\* Corresponding author. Papers are grouped by year; journal papers are listed by their first online publication year.
 
-- ``AAAI'26 (oral)`` ["Think Then Rewrite: Reasoning Enhanced Query Rewriting for Domain Specific Retrieval"](https://ojs.aaai.org/index.php/AAAI/article/view/38527), Ang Li, Yufei Shi, Yuxuan Si, **Yiquan Wu**\*, Ming Cai, Xu Tan, Yi Wang, Changlong Sun, Xiaozhong Liu, Kun Kuang
+### 2027
 
-- ``AAAI'26`` ["P2S: Probabilistic Process Supervision for General-Domain Reasoning Question Answering"](https://arxiv.org/abs/2601.20649), Wenlin Zhong, Chengyuan Liu, **Yiquan Wu**\*, Bovin Tan, Changlong Sun, Yi Wang, Xiaozhong Liu, Kun Kuang
+- **LKMBench: A Comprehensive Unit-Level Analysis of Legal Knowledge Mastery in Large Language Models**  
+  Wei Wang, Minyuan Weng, Sheng Jin, Yi Liu, Yi Wang, Kun Kuang, **Yiquan Wu**.  
+  *AAAI 2027 (Main Track, accepted)*.
+  <!-- TODO: Add the verified publication or preprint URL. -->
 
-- ``EMNLP'25`` ["CoEvo: Coevolution of LLM and Retrieval Model for Domain-Specific Information Retrieval"](https://aclanthology.org/2025.emnlp-main.757/), Ang Li, **Yiquan Wu**\*, Yinghao Hu, Lizhi Qing, Shihang Wang, Chengyuan Liu, Tao Wu, Adam Jatowt, Ming Cai, Fei Wu, Kun Kuang
+- **CourtSim: An End-to-End Speech-Enabled Multi-Agent System for Simulating Courtroom Proceedings**  
+  Yuting Huang, Fangling Qin, Meitong Guo, Yuxin Wang, Zhangyin Tang, Kaihan Xu, Yinghao Hu, Xiaozhong Liu, Changlong Sun, Jun Zhao, Minghui Xiong, Fei Wu, Kun Kuang, **Yiquan Wu** 
+  *AAAI 2027 (Demo Track, accepted)*.
 
-- ``EMNLP'25-Findings`` ["ClaimGen-CN: A Large-scale Chinese Dataset for Legal Claim Generation"](https://aclanthology.org/2025.findings-emnlp.658/), Siying Zhou, **Yiquan Wu**, Hui Chen, Xueyu Hu, Kun Kuang, Adam Jatowt, Chunyan Zheng, Fei Wu
+### 2026
 
-- ``Computer Law & Security Review`` ["Enhancing charge prediction through the collaboration of large and small models"](https://www.sciencedirect.com/science/article/pii/S2212473X25000410?dgcid=author), Bin Wei, Yaoyao Yu, Jiawen Zhang, **Yiquan Wu**\*
-  
-- ``ACL'25`` ["UniLR: Unleashing the Power of LLMs on Multiple Legal Tasks with a Unified Legal Retriever"](https://aclanthology.org/2025.acl-long.584.pdf), Ang Li, **Yiquan Wu**\*, Yifei Liu, Ming Cai, Lizhi Qing, Shihang Wang, Yangyang Kang, Chengyuan Liu, Fei Wu, Kun Kuang
+- **[ChJGBench: A Comprehensive Benchmark for Chinese Legal Judgment Generation with Diagnostic Evaluation](https://aclanthology.org/2026.emnlp-main.1601/)**  
+  Yinghao Hu, Linggang Kong, Qian Xiao, Yuting Huang, Yunlong Zhang, Yujie Zhang, **Yiquan Wu**\*, Fei Duan, Kaisong Song, Jun Lin, Kun Kuang, Fei Wu.  
+  *EMNLP 2026*.
 
-- ``ACL'25-Findings`` ["Rewrite to Jailbreak: Discover Learnable and Transferable Implicit Harmfulness Instruction"](https://arxiv.org/pdf/2502.11084), Yuting Huang, Chengyuan Liu, Yifeng Feng, **Yiquan Wu**, Chao Wu, Fei Wu, Kun Kuang
+- **[Towards Better Legal Reasoning LLMs: Signal Balancing and Reward Scheduling](https://aclanthology.org/2026.findings-emnlp.1273/)**  
+  Yinghao Hu, Qian Xiao, Yuting Huang, Kaisong Song, **Yiquan Wu**\*, Ang Li, Junjie Cao, Jun Lin, Kun Kuang, Fei Wu.  
+  *EMNLP 2026 Findings*.
 
-- ``Artificial Intelligence and Law`` ["Specialized or General AI? A Comparative Evaluation of LLMs Performance in Legal Tasks"](https://link.springer.com/article/10.1007/s10506-025-09460-y), Xue Guo, Yuting Huang, Bin Wei, Kun Kuang, **Yiquan Wu**, Leilei Gan, Xianshan Huang, Xianglin Dong
+- **[GraTAG: Production AI Search via Graph-Based Query Decomposition and Triplet Aligned Generation with Rich Multimodal Representations](https://doi.org/10.1145/3770855.3818426)**  
+  Bo Tang, Junyi Zhu, Ang Li, **Yiquan Wu**, Kun Kuang, Beihong Jin, Jiahao Wu, Hao Wang, Chenyang Xi, Yuchen Feng, Wenqiang Wei, Chunyu Li, Zehao Lin, Zhiyu Li, Feiyu Xiong, Beibei Li, Kaiwen Wei, Jingrun Chen.  
+  *KDD 2026*.
 
-- ``ICAIL'25`` ["Deep Interaction Timing: FOL-based Complexity Differentiation for Legal Queries"](), Tong Zhang, **Yiquan Wu**\*, Rujing Yao, Qianyu Zhang, Changlong Sun, Chenghao Wang, Xiaozhong Liu 
+- **[‘I Don't Know What to Say’: A Fact-Filling Questionnaire Method to Help Non-Experts Talk to LegalAI Assistant](https://aclanthology.org/2026.findings-acl.592/)**  
+  Yuting Huang, **Yiquan Wu**\*, Meitong Guo, Ang Li, Xiaozhong Liu, Keting Yin, Fei Wu, Kun Kuang.  
+  *ACL 2026 Findings*.
 
-- ``ICAIL'25`` ["Universal Legal Article Prediction via Tight Collaboration between Supervised Classification Model and LLM"](), Xiao Chi, Wenlin Zhong, **Yiquan Wu**\*, Wei Wang, Kun Kuang, Fei Wu, Minghui Xiong
+- **[SplitThenMerge: Token-Level Skill-Compositional Sparse Mixture-of-Experts for Complex Domain-Specific Tasks](https://aclanthology.org/2026.findings-acl.606/)**  
+  Yuting Huang, Jiawen Zhang, **Yiquan Wu**\*, Yinghao Hu, Fei Wu, Kun Kuang.  
+  *ACL 2026 Findings*.
 
-- ``WWW'25 (demo)`` ["Intelligent Legal Assistant: An Interactive Clarification System for Legal Question Answering"](https://arxiv.org/abs/2502.07904), Rujing Yao, **Yiquan Wu**, Tong Zhang, Xuhui Zhang, Yuting Huang, Yang Wu, Jiayin Yang, Changlong Sun, Fang Wang, Xiaozhong Liu
+- **[SAFO: Stable Adaptive Fairness Optimization for LLM-Based Social Survey Simulation](https://aclanthology.org/2026.acl-long.1458/)**  
+  Chenxi Lin, Zhuoren Jiang, Kaisong Song, **Yiquan Wu**.  
+  *ACL 2026*.
 
-- ``NAACL'25`` ["Legal Judgment Prediction based on Knowledge-enhanced Multi-Task and Multi-Label Text Classification"](https://aclanthology.org/2025.naacl-long.355.pdf), Ang Li, **Yiquan Wu**\*, Ming Cai, Adam Jatowt, Xiang Zhou, Weiming Lu, Changlong Sun, Fei Wu, Kun Kuang
+- **Retrieval, Discrimination, and Execution: A Synergistic LLM Framework for Legal Mathematical Reasoning Task**  
+  Jiawen Zhang, Bowen Tan, Yuting Huang, Xiao Chi, Bin Wei, Minghui Xiong, **Yiquan Wu**\*.  
+  *ICAIL 2026*.
+  <!-- TODO: Add the verified publication or preprint URL. -->
 
-- ``KDD'24 (oral)`` ["Xinyu: An Efficient LLM-based System for Commentary Generation"](https://arxiv.org/abs/2408.11609), **Yiquan Wu**, Bo Tang, Chenyang Xi, Yu Yu, Pengyu Wang, Yifei Liu, Kun Kuang, Haiying Deng, Zhiyu li, Feiyu Xiong, Jie Hu, Cheng Peng, Zhonghao Wang, WangYi, Yi Luo, Mingchuan Yang
+- **[LegalAI Research in LLM Era: Data, Modeling and Evaluation](https://link.springer.com/article/10.1007/s10462-026-11514-9)**  
+  Xiao Chi, Wei Wang, Ziyao Zhang, Ang Li, Yuting Huang, **Yiquan Wu**\*, Kun Kuang, Changlong Sun, Xiaozhong Liu, Fei Wu, Minghui Xiong.  
+  *Artificial Intelligence Review*.
 
-- ``ACL'24-Findings`` ["Chain-of-Quizzes: Pedagogy-inspired Example Selection in In-Context-Learning"](https://aclanthology.org/2024.findings-acl.603/), **Yiquan Wu**, Anlai Zhou, Yuhang Liu, Yifei Liu, Adam Jatowt, Weiming Lu, Jun Xiao, Kun Kuang
+- **[Think Then Rewrite: Reasoning Enhanced Query Rewriting for Domain Specific Retrieval](https://ojs.aaai.org/index.php/AAAI/article/view/38527)**  
+  Ang Li, Yufei Shi, Yuxuan Si, **Yiquan Wu**\*, Ming Cai, Xu Tan, Yi Wang, Changlong Sun, Xiaozhong Liu, Kun Kuang.  
+  *AAAI 2026 (Oral)*.
 
-- ``ACL'24-Findings`` ["Latent Learningscape Guided In-context Learning"](https://aclanthology.org/2024.findings-acl.482/), Anlai Zhou, Sunshine Jiang, Yifei Liu, **Yiquan Wu**, Kun Kuang, Jun Xiao
+- **[P2S: Probabilistic Process Supervision for General-Domain Reasoning Question Answering](https://arxiv.org/abs/2601.20649)**  
+  Wenlin Zhong, Chengyuan Liu, **Yiquan Wu**\*, Bovin Tan, Changlong Sun, Yi Wang, Xiaozhong Liu, Kun Kuang.  
+  *AAAI 2026*.
 
-- ``KBS`` ["Unlocking authentic judicial reasoning: A Template-Based Legal Information Generation framework for judicial views"](https://www.sciencedirect.com/science/article/abs/pii/S0950705124008669), Xiang Zhou, Yudong Wu, Ang Li, Ming Cai, **Yiquan Wu**, Kun Kuang.
-  
-- ``KBS`` ["DuaPIN: Auxiliary task enhanced dual path interaction network for civil court view generation"](https://www.sciencedirect.com/science/article/abs/pii/S0950705124003630), Nayu Liu, Luyao Ma, **Yiquan Wu**, Kaiwen Wei, Cunhang Fan, Yating Zhang.
-  
-- ``AAAI'24`` ["De-biased Attention Supervision for Text Classification with Causality"](https://ojs.aaai.org/index.php/AAAI/article/view/29897), **Yiquan Wu**, Yifei Liu, Ziyu Zhao, Weiming Lu, Yating Zhang, Changlong Sun, Fei Wu, Kun Kuang. 
+### 2025
 
-- ``NAACL'24-Findings`` ["Unleashing the Power of LLMs in Court View Generation by Stimulating Internal Knowledge and Incorporating External Knowledge"](https://aclanthology.org/2024.findings-naacl.177.pdf), Yifei Liu, **Yiquan Wu\***, Ang Li, Yating Zhang, Changlong Sun, Weiming Lu, Fei Wu, Kun Kuang
+- **[CoEvo: Coevolution of LLM and Retrieval Model for Domain-Specific Information Retrieval](https://aclanthology.org/2025.emnlp-main.757/)**  
+  Ang Li, **Yiquan Wu**\*, Yinghao Hu, Lizhi Qing, Shihang Wang, Chengyuan Liu, Tao Wu, Adam Jatowt, Ming Cai, Fei Wu, Kun Kuang.  
+  *EMNLP 2025*.
 
-- ``COLING'24`` ["Enhancing Court View Generation with Knowledge Injection and Guidance"](https://aclanthology.org/2024.lrec-main.522.pdf), Ang Li, **Yiquan Wu**, Yifei Liu, Kun Kuang, Fei Wu, Ming Cai.
+- **[ClaimGen-CN: A Large-scale Chinese Dataset for Legal Claim Generation](https://aclanthology.org/2025.findings-emnlp.658/)**  
+  Siying Zhou, **Yiquan Wu**, Hui Chen, Xueyu Hu, Kun Kuang, Adam Jatowt, Chunyan Zheng, Fei Wu.  
+  *EMNLP 2025 Findings*.
 
-- ``COLING'24`` ["From Graph to Word Bag: Introducing Domain Knowledge to Confusing Charge Prediction"](http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.659.pdf), Ang Li, Qiangchao Chen, **Yiquan Wu**, Xiang Zhou, Kun Kuang, Fei Wu and Ming Cai.
+- **[Enhancing charge prediction through the collaboration of large and small models](https://www.sciencedirect.com/science/article/pii/S2212473X25000410)**  
+  Bin Wei, Yaoyao Yu, Jiawen Zhang, **Yiquan Wu**\*.  
+  *Computer Law & Security Review*.
 
-- ``EMNLP'23 (oral)`` ["Precedent-Enhanced Legal Judgment Prediction with LLM and Domain-Model Collaboration"](https://aclanthology.org/2023.emnlp-main.740/), **Yiquan Wu**, Siying Zhou, Yifei Liu, Weiming Lu, Xiaozhong Liu, Yating Zhang, Changlong Sun, Fei Wu, Kun Kuang. 
+- **[UniLR: Unleashing the Power of LLMs on Multiple Legal Tasks with a Unified Legal Retriever](https://aclanthology.org/2025.acl-long.584/)**  
+  Ang Li, **Yiquan Wu**\*, Yifei Liu, Ming Cai, Lizhi Qing, Shihang Wang, Yangyang Kang, Chengyuan Liu, Fei Wu, Kun Kuang.  
+  *ACL 2025*.
 
-- ``ACL'23-Findings`` ["Focus-aware Response Generation in Inquiry Conversation"](https://aclanthology.org/2023.findings-acl.797.pdf), **Yiquan Wu**, Weiming Lu, Yating Zhang, Adam Jatowt, Jun Feng, Changlong Sun, Fei Wu, Kun Kuang.
+- **[Rewrite to Jailbreak: Discover Learnable and Transferable Implicit Harmfulness Instruction](https://aclanthology.org/2025.findings-acl.189/)**  
+  Yuting Huang, Chengyuan Liu, Yifeng Feng, **Yiquan Wu**, Chao Wu, Fei Wu, Kun Kuang.  
+  *ACL 2025 Findings*.
 
-- ``SIGIR'23`` ["ML-LJP: MultiLaw Aware Legal Judgment Prediction"](https://dl.acm.org/doi/pdf/10.1145/3539618.3591731?casa_token=WszNtDgTojEAAAAA:2flLNOaXZKg0fkrt_ZcjU3xvpri9m7dXIYbI17MN3XotC2ePuIeONg3R25Qs7kVKsx9y_qOQ2EZK), Yifei Liu, **Yiquan Wu**\*, Yating Zhang, Changlong Sun, Weiming Lu, Fei Wu, Kun Kuang.
+- **[Specialized or general AI? a comparative evaluation of LLMs’ performance in legal tasks](https://link.springer.com/article/10.1007/s10506-025-09460-y)**  
+  Xue Guo, Yuting Huang, Bin Wei, Kun Kuang, **Yiquan Wu**, Leilei Gan, Xianshan Huang, Xianglin Dong.  
+  *Artificial Intelligence and Law*.
 
-- ``EMNLP'22`` ["Towards Interactivity and Interpretability: A Rationale-based Legal Judgment Prediction Framework"](https://aclanthology.org/2022.emnlp-main.316.pdf), **Yiquan Wu**, Yifei Liu, Weiming Lu, Yating Zhang, Jun Feng, Changlong Sun, Fei Wu, Kun Kuang.
+- **[Deep Interaction Timing: FOL-based Complexity Differentiation for Legal Queries](https://doi.org/10.1145/3769126.3769248)**  
+  Tong Zhang, **Yiquan Wu**\*, Rujing Yao, Qianyu Zhang, Changlong Sun, Chenghao Wang, Xiaozhong Liu.  
+  *ICAIL 2025*.
 
-- ``ACL'22`` ["De-Bias for Generative Extraction in Unified NER Task"](https://aclanthology.org/2022.acl-long.59.pdf), Shuai Zhang, Yongliang Shen, Zeqi Tan, **Yiquan Wu**, Weiming Lu.
+- **[Universal Legal Article Prediction via Tight Collaboration between Supervised Classification Model and LLM](https://arxiv.org/abs/2509.22119)**  
+  Xiao Chi, Wenlin Zhong, **Yiquan Wu**\*, Wei Wang, Kun Kuang, Fei Wu, Minghui Xiong.  
+  *ICAIL 2025*.
 
-- ``CICAI'22`` ["Similar Case Based Prison Term Prediction"](https://link.springer.com/chapter/10.1007/978-3-031-20503-3_23), Siying Zhou, Yifei Liu, **Yiquan Wu**\*, Kun Kuang, Chunyan Zheng, Fei Wu.
+- **[Intelligent Legal Assistant: An Interactive Clarification System for Legal Question Answering](https://arxiv.org/abs/2502.07904)**  
+  Rujing Yao, **Yiquan Wu**, Tong Zhang, Xuhui Zhang, Yuting Huang, Yang Wu, Jiayin Yang, Changlong Sun, Fang Wang, Xiaozhong Liu.  
+  *WWW 2025 (Demo)*.
 
-- ``Artificial Intelligence and Law`` ["LK-IB: a hybrid framework with legal knowledge injection for compulsory measure prediction"](https://link.springer.com/article/10.1007/s10506-023-09362-x), Xiang Zhou, Qi Liu, **Yiquan Wu**, Qiangchao Chen, and Kun Kuang.
+- **[Legal Judgment Prediction based on Knowledge-enhanced Multi-Task and Multi-Label Text Classification](https://aclanthology.org/2025.naacl-long.355/)**  
+  Ang Li, **Yiquan Wu**\*, Ming Cai, Adam Jatowt, Xiang Zhou, Weiming Lu, Changlong Sun, Fei Wu, Kun Kuang.  
+  *NAACL 2025*.
 
-- ``EMNLP'20`` ["De-biased Court’s View Generation with Causality"](https://aclanthology.org/2020.emnlp-main.56/), **Yiquan Wu**, Kun Kuang, Yating Zhang, Xiaozhong Liu, Changlong Sun, Jun Xiao, Yueting Zhuang, Luo Si, Fei Wu.
+### 2024
 
-<!-- - ``SIGIR'20-Workshop`` ["Automatic Text Revision with Application to Legal Documents"](https://legalai2020.github.io/file/wuyiquan.pdf), **Yiquan Wu**, Kun Kuang, Fei Wu. -->
+- **[Xinyu: An Efficient LLM-based System for Commentary Generation](https://arxiv.org/abs/2408.11609)**  
+  **Yiquan Wu**, Bo Tang, Chenyang Xi, Yu Yu, Pengyu Wang, Yifei Liu, Kun Kuang, Haiying Deng, Zhiyu li, Feiyu Xiong, Jie Hu, Cheng Peng, Zhonghao Wang, WangYi, Yi Luo, Mingchuan Yang.  
+  *KDD 2024 (Oral)*.
 
-# 📑 Academic Service  
-- Reviewer:
+- **[Chain-of-Quizzes: Pedagogy-inspired Example Selection in In-Context-Learning](https://aclanthology.org/2024.findings-acl.603/)**  
+  **Yiquan Wu**, Anlai Zhou, Yuhang Liu, Yifei Liu, Adam Jatowt, Weiming Lu, Jun Xiao, Kun Kuang.  
+  *ACL 2024 Findings*.
 
-  Reviewer: Nature Communications, Computing Law, Information Processing and Management, Artificial Intelligence and Law, Knowledge-Based Systems
+- **[Latent Learningscape Guided In-context Learning](https://aclanthology.org/2024.findings-acl.482/)**  
+  Anlai Zhou, Sunshine Jiang, Yifei Liu, **Yiquan Wu**, Kun Kuang, Jun Xiao.  
+  *ACL 2024 Findings*.
 
-  Area Chair: ACL, EMNLP, NAACL
-  
-  Program Committee: AAAI
-  
-- Organization Committee:
+- **[Unlocking authentic judicial reasoning: A Template-Based Legal Information Generation framework for judicial views](https://www.sciencedirect.com/science/article/abs/pii/S0950705124008669)**  
+  Xiang Zhou, Yudong Wu, Ang Li, Ming Cai, **Yiquan Wu**, Kun Kuang.  
+  *Knowledge-Based Systems*.
 
-  [Internal Communication Chairs, ACL2025](https://2025.aclweb.org/organization/), [Forum Chair, ChinaLLM2025](https://www.itdks.com/Home/Act/apply?id=8346), [Committee, AILaw@AAAI26](https://bridge-ai-law.github.io/)
+- **[DuaPIN: Auxiliary task enhanced dual path interaction network for civil court view generation](https://www.sciencedirect.com/science/article/abs/pii/S0950705124003630)**  
+  Nayu Liu, Luyao Ma, **Yiquan Wu**, Kaiwen Wei, Cunhang Fan, Yating Zhang.  
+  *Knowledge-Based Systems*.
+
+- **[De-biased Attention Supervision for Text Classification with Causality](https://ojs.aaai.org/index.php/AAAI/article/view/29897)**  
+  **Yiquan Wu**, Yifei Liu, Ziyu Zhao, Weiming Lu, Yating Zhang, Changlong Sun, Fei Wu, Kun Kuang.  
+  *AAAI 2024*.
+
+- **[Unleashing the Power of LLMs in Court View Generation by Stimulating Internal Knowledge and Incorporating External Knowledge](https://aclanthology.org/2024.findings-naacl.177/)**  
+  Yifei Liu, **Yiquan Wu**\*, Ang Li, Yating Zhang, Changlong Sun, Weiming Lu, Fei Wu, Kun Kuang.  
+  *NAACL 2024 Findings*.
+
+- **[Enhancing Court View Generation with Knowledge Injection and Guidance](https://aclanthology.org/2024.lrec-main.522/)**  
+  Ang Li, **Yiquan Wu**, Yifei Liu, Kun Kuang, Fei Wu, Ming Cai.  
+  *LREC-COLING 2024*.
+
+- **[From Graph to Word Bag: Introducing Domain Knowledge to Confusing Charge Prediction](https://aclanthology.org/2024.lrec-main.659/)**  
+  Ang Li, Qiangchao Chen, **Yiquan Wu**, Xiang Zhou, Kun Kuang, Fei Wu, Ming Cai.  
+  *LREC-COLING 2024*.
+
+### 2023
+
+- **[Precedent-Enhanced Legal Judgment Prediction with LLM and Domain-Model Collaboration](https://aclanthology.org/2023.emnlp-main.740/)**  
+  **Yiquan Wu**, Siying Zhou, Yifei Liu, Weiming Lu, Xiaozhong Liu, Yating Zhang, Changlong Sun, Fei Wu, Kun Kuang.  
+  *EMNLP 2023 (Oral)*.
+
+- **[Focus-aware Response Generation in Inquiry Conversation](https://aclanthology.org/2023.findings-acl.797/)**  
+  **Yiquan Wu**, Weiming Lu, Yating Zhang, Adam Jatowt, Jun Feng, Changlong Sun, Fei Wu, Kun Kuang.  
+  *ACL 2023 Findings*.
+
+- **[ML-LJP: MultiLaw Aware Legal Judgment Prediction](https://doi.org/10.1145/3539618.3591731)**  
+  Yifei Liu, **Yiquan Wu**\*, Yating Zhang, Changlong Sun, Weiming Lu, Fei Wu, Kun Kuang.  
+  *SIGIR 2023*.
+
+- **[LK-IB: a hybrid framework with legal knowledge injection for compulsory measure prediction](https://link.springer.com/article/10.1007/s10506-023-09362-x)**  
+  Xiang Zhou, Qi Liu, **Yiquan Wu**, Qiangchao Chen, Kun Kuang.  
+  *Artificial Intelligence and Law*.
+
+### 2022
+
+- **[Towards Interactivity and Interpretability: A Rationale-based Legal Judgment Prediction Framework](https://aclanthology.org/2022.emnlp-main.316/)**  
+  **Yiquan Wu**, Yifei Liu, Weiming Lu, Yating Zhang, Jun Feng, Changlong Sun, Fei Wu, Kun Kuang.  
+  *EMNLP 2022*.
+
+- **[De-Bias for Generative Extraction in Unified NER Task](https://aclanthology.org/2022.acl-long.59/)**  
+  Shuai Zhang, Yongliang Shen, Zeqi Tan, **Yiquan Wu**, Weiming Lu.  
+  *ACL 2022*.
+
+- **[Similar Case Based Prison Term Prediction](https://link.springer.com/chapter/10.1007/978-3-031-20503-3_23)**  
+  Siying Zhou, Yifei Liu, **Yiquan Wu**\*, Kun Kuang, Chunyan Zheng, Fei Wu.  
+  *CICAI 2022*.
+
+### 2020
+
+- **[De-biased Court’s View Generation with Causality](https://aclanthology.org/2020.emnlp-main.56/)**  
+  **Yiquan Wu**, Kun Kuang, Yating Zhang, Xiaozhong Liu, Changlong Sun, Jun Xiao, Yueting Zhuang, Luo Si, Fei Wu.  
+  *EMNLP 2020*.
+
+<!-- - SIGIR 2020 Workshop: Automatic Text Revision with Application to Legal Documents. https://legalai2020.github.io/file/wuyiquan.pdf -->
+
+# 📑 Academic Service
+
+- **Journal Reviewer:** Nature Communications, Computing Law, Information Processing and Management, Artificial Intelligence and Law, Knowledge-Based Systems, Pattern Recognition.
+- **Area Chair:** ACL, EMNLP, NAACL.
+- **Program Committee Member:** AAAI, ICLR, NeurIPS.
+- **Conference Organization:** [Internal Communication Chairs, ACL 2025](https://2025.aclweb.org/organization/); [Forum Chair, ChinaLLM 2025](https://www.itdks.com/Home/Act/apply?id=8346); [Committee, AILaw at AAAI 2026](https://bridge-ai-law.github.io/).
+
 - Talk:
 
 <div style="display: flex; align-items: center; gap: 15px;">
@@ -151,17 +254,13 @@ The platform can be accessed [here](https://zjughls.jinriyuefa.com/login).
 
 </div>
 
-  
 
-
-
-
-# 📖 Educations
+# 📖 Education
 -  Ph.D., Computer Science, Zhejiang University, Hangzhou, China.
 
 -  Visiting student, University of Innsbruck, Innsbruck, Austria.
 
--  Bachelor, Computer Science, Zhejiang University, Hangzhou, China.
+-  B.S., Computer Science, Zhejiang University, Hangzhou, China.
 
 <!-- - *2012.09 - 2015.06*, Yuyao High School, Ningbo, China. -->
 
@@ -172,7 +271,7 @@ The platform can be accessed [here](https://zjughls.jinriyuefa.com/login).
 <!-- - ``2017,2022`` Sports and Arts Scholarship (Top 1%) -->
 <!-- - ``2016,2017,2018,2020,2021,2023`` Excellent Student of Zhejiang University (Top 8%)  -->
 
-# 🏃 Sport
+# 🏃 Sports
 <div align="center">
 <img src='/images/basketball.png' alt="basketball" width="60%">
 </div>
@@ -180,7 +279,7 @@ The platform can be accessed [here](https://zjughls.jinriyuefa.com/login).
 <!-- ![Image](../images/basketball.png "basketball") -->
 
 - ``2024 - Present`` Assistant Coach of the Zhejiang University Men's Basketball Team.
-  
+
 - ``2019 - 2024`` Captain of the Zhejiang University Men's Basketball Team.
 
 - ``2019, 2020, 2021`` Outstanding Athlete of Chinese University Basketball Association League (CUBAL).
@@ -195,4 +294,4 @@ The platform can be accessed [here](https://zjughls.jinriyuefa.com/login).
 
 
 # 💻 Internships
-- *2018.11 - 2024.05*, [Damo Academy(Tongyi Lab)](https://damo.alibaba.com/), Hangzhou.
+- *2018.11 - 2024.05*, [DAMO Academy (Tongyi Lab)](https://damo.alibaba.com/), Hangzhou.
